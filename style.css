@@ -1,0 +1,124 @@
+body{
+    background: linear-gradient(180deg,#071029 0%, #08102a 60%);
+ color: #eef2ff;
+  max-width:1100px;
+      margin:24px auto;
+      padding:0 18px;
+}
+header {
+  background:linear-gradient(90deg, rgba(255,255,255,0.02), transparent);
+  color: #eef2ff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: none;
+}
+.logo{
+  border-radius: 20px;
+  padding: 30px;
+  border: #000;
+  background-color: #000;
+}
+a {
+ color:#D3DAD9;
+  background:#070F2B;
+  border-radius: 15px;
+    padding: 6px 20px;
+  text-decoration: none;
+}
+nav a:hover{
+  color: #798bc7;
+  background-color: #0d1f53;
+  border-radius: 10px;
+}
+main{
+  display: flex;
+}
+.school .more-info {
+  color: #070F2B;
+  background-color: #F9F3EF;
+  border-radius: 15px;
+  display: inline-block;
+}
+.school .more-info p {
+  background-color: #F9F3EF;
+}
+
+button{
+  border-radius: 10px;
+  background-color: #F9F3EF;
+  height: 30px;
+  color: #070f2b;
+  border: none;
+  margin: 4px;
+}
+aside{
+  width: 25%;
+  background-color: #050e27;
+  padding: 6px 20px;
+}
+main section{
+  flex: 1;
+  padding: 10px;
+}
+.information{
+    justify-content: space-between;
+    display: flex;
+}
+.grp1{
+   display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:14px;
+      margin-top:20px ;
+      
+}
+
+.grp1 .pro-club{
+  background-color: #040d20;
+  border-radius: 10px;
+}
+.grp1 .cook-club{
+  background-color: #040d20;
+  border-radius: 10px;
+}
+.grp1 .art-club{
+    background-color: #040d20;
+  border-radius: 10px;
+}
+.grp2{
+   display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:14px;
+      margin-top:20px ;
+      
+}
+.media-club{
+  background-color: #040d20;
+  border-radius: 10px;
+}
+.math-club{
+  background-color: #040d20;
+  border-radius: 10px;
+}
+.sci-club{
+    background-color: #040d20;
+  border-radius: 10px;
+}
+.schedule{
+  background-color: #040d20;
+}
+footer{
+ margin:24px;
+ padding: 18px;
+ background-color: #000;
+ color: #F9F3EF;
+}
+.me{
+  text-align: right;
+}
+.call-me{
+  text-align: left;
+}
+time{
+  text-align: left;
+}
